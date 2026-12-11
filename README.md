@@ -666,6 +666,6 @@ This shows that $\pi_6$ does appear naturally in the Goldbach-polynomial framewo
 
 
 ------------
-cite: https://doi.org/10.5281/zenodo.17913888, https://doi.org/10.13140/RG.2.2.22119.76963 , https://doi.org/10.13140/RG.2.2.15449.58721, https://doi.org/10.13140/RG.2.2.32286.60487
+cite: https://doi.org/10.1080/00255572.2026.2773700, https://doi.org/10.5281/zenodo.17913888, https://doi.org/10.13140/RG.2.2.22119.76963 , https://doi.org/10.13140/RG.2.2.15449.58721, https://doi.org/10.13140/RG.2.2.32286.60487
 
 Watch the video of an explanation given by NotebookLM: https://youtu.be/DDWACYEdIhQ
